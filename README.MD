@@ -1,6 +1,20 @@
+<div align="center">
+
 # Sysadmin Scripts
 
-A small collection of **Windows** support scripts for Active Directory, Acrobat/Reader, Microsoft Teams, OneDrive, classic Outlook and optional Windows apps. All eight CMD entry points default to **preview only**. No script downloads or executes remote code.
+**Preview-first Windows support scripts for Active Directory, Acrobat/Reader, Teams, OneDrive, classic Outlook and optional apps.**
+
+[![Script checks](https://github.com/Luis-0508/sysadmin-scripts/actions/workflows/script-checks.yml/badge.svg)](https://github.com/Luis-0508/sysadmin-scripts/actions/workflows/script-checks.yml)
+[![PowerShell](https://img.shields.io/badge/PowerShell-5.1-5391fe?logo=powershell&logoColor=white)](https://learn.microsoft.com/en-us/powershell/)
+[![License](https://img.shields.io/badge/license-MIT-4d6b2f)](LICENSE)
+
+<img src="docs/images/preview.webp" alt="Preview output of the Teams cache and Adobe JavaScript scripts, run against a demo profile" width="900">
+
+</div>
+
+## Overview
+
+A small collection of **Windows** support scripts. All eight CMD entry points default to **preview only**. No script downloads or executes remote code. The image above shows real preview output from a demo profile.
 
 > **Read this before using the scripts on a user's PC.** `/apply` changes the current machine or account, sometimes irreversibly. Test in an isolated VM, review the proposed targets, keep backups and verify the affected account. The repository is MIT-licensed and provided without warranty.
 
